@@ -1,0 +1,1 @@
+Place your assets (drop.png, bucket.png, etc.) in this folder.
